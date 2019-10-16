@@ -8,7 +8,7 @@
 #### 5.폴더,파일 현황 출력: `$ git status`
 #### 6.Git허브 웹페이지에서 레파지토리 생성후
 ####  `$ git remote add origin https://github.com/sftth/test.git`
-> ####  origin이란 별칭으로 https://github.com/레파지토리주소 의 레파지토리 등록 *웹페이지에서 먼저생성되어있어야함
+> ####  origin이란 별칭으로 'https://github.com/레파지토리주소' 의 레파지토리 등록 *웹페이지에서 먼저생성되어있어야함
 #### 7.현재 폴더의 파일을 Git레파지토리에 등록 `$ git add .`
 #### 8.커밋 후 푸쉬 진행` $ git commit –m “initial commit”` ` $ git push –u origin master`
 > origin이랑 별칭을 통해 아까 등록한 레파지토리 주소가 적용됨
