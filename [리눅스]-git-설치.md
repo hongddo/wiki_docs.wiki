@@ -1,4 +1,4 @@
-Welcome to the docs wiki!
+**Git 설치법**
 ***
 
 ㅁㅁ
