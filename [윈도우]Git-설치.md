@@ -6,7 +6,8 @@
 #### 3.git-bash에서 cd 명령어로 공유할 프로젝트 폴더로 간다.(해당위치에 git 설치)
 #### 4.git폴더 초기화: `$ git init`
 #### 5.폴더,파일 현황 출력: `$ git status`
-#### 6.Git허브 웹페이지에서 레파지토리 생성후 `$ git remote add origin https://github.com/sftth/test.git`
+#### 6.Git허브 웹페이지에서 레파지토리 생성후
+ `$ git remote add origin https://github.com/sftth/test.git`
 > ####  origin이란 별칭으로 https://github.com/레파지토리주소 의 레파지토리 등록 *웹페이지에서 먼저생성되어있어야함
 #### 7.현재 폴더의 파일을 Git레파지토리에 등록 `$ git add .`
         
