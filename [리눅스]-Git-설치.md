@@ -15,6 +15,11 @@ z->gz파일 x->압축풀기 v->로그남기기 f->폴더에 해당파일명으�
 ***
 ## ec2에 git 설치시 에러부분
 * #### make && make install 에러 :zlib.h: No such file or directory
-> `해결 : yum install -y zlib-devel , yum install -y zlib`
-* #### make[1]: *** [perl.mak] Error 2에러 
-> `해결 : yum install perl-ExtUtils-MakeMaker`
+> `해결 : sudo yum install -y zlib-devel , sudo yum install -y zlib`
+* #### make[1]: *** [perl.mak] Error 2 에러 
+> `해결 : sudo yum install perl-ExtUtils-MakeMaker`
+* #### [po/hu.msg] Error 127 에러
+> 해결: sudo yum install tcl
+* ####  msgfmt: command not found
+make: *** [po/build/locale/pt_PT/LC_MESSAGES/git.mo] Error 127 
+> 해결 : sudo yum install gettext
