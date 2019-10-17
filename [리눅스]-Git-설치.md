@@ -7,3 +7,12 @@
 #### 3.cd명령어로 원하는 폴더로 이동 후 압축해제
 >  `tar -zxvf git-2.9.5.tar.gz `  
 z->gz파일 x->압축풀기 v->로그남기기 f->폴더에 해당파일명으로 압축풀기(필수)
+#### 4.압축푼 git 폴더로 이동후 아래의 명령어를 입력하여 컴파일(경로는 각자의경로로)
+>`  ./configure --prefix=/sorc001/applications/ciserv/git`
+#### 5.make 명령어 실행
+>`make && make install`
+
+***
+## ec2에 git 설치시 에러부분
+* #### make && make install 에러 :zlib.h: No such file or directory
+> `해결 : yum install -y zlib-devel , yum install -y zlib`
