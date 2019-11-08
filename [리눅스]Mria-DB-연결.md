@@ -6,6 +6,6 @@ ssh ec2-user@ec2-13-125-206-247.ap-northeast-2.compute.amazonaws.com -i /home/ec
 ### Maria DB 실행/중지
 `mysql.server start / mysql.server stop`
 ### 테이블 사용
-`* USE dbname;`
+` USE dbname;`
 ### 내용 전체보기
-`* slect * from dbname;`
+` slect * from dbname;`
