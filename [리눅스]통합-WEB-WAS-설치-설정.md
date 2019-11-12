@@ -11,3 +11,9 @@
 ### WAS
 ***
 * env.sh 확인 xxxx -> 코드명으로 변경,was버전 최신화(폴더명변경)
+
+***
+### 설치
+KIN/bin 에서 WEB_WAS_INSTALL.sh 실행
+명령어: `./WEB_WAS_INSTALL.sh 시스템명 ip1 ip2`
+> ip같을경우 ip1 = ip2 입력
