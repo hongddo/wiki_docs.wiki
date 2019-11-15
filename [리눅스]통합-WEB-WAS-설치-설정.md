@@ -20,6 +20,6 @@
 
 ***
 ### 설치
-KIN/bin 에서 WEB_WAS_INSTALL.sh 실행
+KIN/bin 에서 WEB_WAS_INSTALL.sh 실행(실행전 vi를통해 tomcat버전,경로 확인)
 명령어: `./WEB_WAS_INSTALL.sh 시스템명 ip1 ip2`
 > ip같을경우 ip1 = ip2 입력
